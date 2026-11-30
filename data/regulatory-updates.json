@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T07:45:22.568Z",
-  "generatedDate": "2026-11-29",
+  "generatedAt": "2026-11-30T08:46:31.074Z",
+  "generatedDate": "2026-11-30",
   "mode": "daily-online-fetch",
   "reason": "github-actions",
   "sourcesChecked": [
@@ -47,30 +47,6 @@
   ],
   "briefings": [
     {
-      "date": "2026",
-      "sourceDate": "2026-10-28",
-      "effectiveDate": "2026-11-09",
-      "enactedDate": "2026-10-28",
-      "promulgatedDate": null,
-      "title": "PADK 14/2026：Tata Kelola dan Manajemen Risiko dalam Penyelenggaraan P...",
-      "regulator": "OJK",
-      "licenses": [
-        "商业银行"
-      ],
-      "licenseIds": [
-        "commercial-bank"
-      ],
-      "level": "高",
-      "summary": "OJK 发布了 PADK 14/2026，规则主题是Tata Kelola dan Manajemen Risiko dalam Penyelenggaraan Produk Investasi Perbankan Syariah。",
-      "impact": "这项规则把 ITSK 经营者的治理、风险管理、内控和系统责任放到更明确的监管框架里，ICS/PAJK 等主体都需要纳入准入后合规清单。",
-      "action": "申牌或收购材料中补齐董事会职责、风险管理制度、信息安全职责、外包管理和持续合规机制。",
-      "keywords": "padk, manajemen risiko, tata kelola, 商业银行",
-      "sourceLabel": "OJK Regulasi",
-      "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-14-Tahun-2026-Tata-Kelola-dan-Manajemen-Risiko-dalam-Penyelenggaraan-Produk-Investasi-Perbankan-Syariah.aspx",
-      "sourceOriginalTitle": "Tata Kelola dan Manajemen Risiko dalam Penyelenggaraan Produk Investasi Perbankan Syariah",
-      "sourceStatus": "每日更新器于 2026-11-29T07:45:22.568Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。"
-    },
-    {
       "date": "2025",
       "sourceDate": "2025-10-22",
       "effectiveDate": "2027-04-01",
@@ -92,7 +68,7 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-23-SEOJK06-2025-Laporan-Bulanan-Perusahaan-Modal-Ventura-dan-Perusahaan-Modal-Ventura-Syariah.aspx",
       "sourceOriginalTitle": "Perubahan Atas Surat Edaran Otoritas Jasa Keuangan Nomor 25/SEOJK.05/2019 tentang Laporan Bulanan Perusahaan Modal Ventura dan Perusahaan Modal Ventura Syariah",
-      "sourceStatus": "每日更新器于 2026-11-29T07:45:22.568Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。"
+      "sourceStatus": "每日更新器于 2026-11-30T08:46:31.074Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。"
     },
     {
       "date": "2025",
@@ -116,7 +92,7 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-45-PADK06-2025-Laporan-Bulanan-Perusahaan-Pembiayaan-dan-Perusahaan-Pembiayaan-Syariah.aspx",
       "sourceOriginalTitle": "Laporan Bulanan Perusahaan Pembiayaan dan Perusahaan Pembiayaan Syariah",
-      "sourceStatus": "每日更新器于 2026-11-29T07:45:22.568Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。"
+      "sourceStatus": "每日更新器于 2026-11-30T08:46:31.074Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。"
     },
     {
       "date": "2025",
@@ -150,7 +126,7 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-20-SEOJK08-2025-Publikasi-Penanganan-Pengaduan-dan-Laporan-Layanan-Pengaduan.aspx",
       "sourceOriginalTitle": "Publikasi Penanganan Pengaduan dan Laporan Layanan Pengaduan",
-      "sourceStatus": "每日更新器于 2026-11-29T07:45:22.568Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。"
+      "sourceStatus": "每日更新器于 2026-11-30T08:46:31.074Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。"
     },
     {
       "date": "2026",
@@ -175,7 +151,7 @@
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-7-Tahun-2026-Kewajiban-Penyediaan-Modal-Minimum-dan-Pemenuhan-Modal-Inti-Minimum-Bank-Perekonomian-Rakyat.aspx",
       "sourceAltLabel": "备用：OJK 站内检索",
       "sourceAltUrl": "https://www.ojk.go.id/id/regulasi/_layouts/15/osssearchresults.aspx?u=https%3A%2F%2Fwww.ojk.go.id%2Fid%2Fregulasi&k=Kewajiban%20Penyediaan%20Modal%20Minimum%20Bank%20Perekonomian%20Rakyat",
-      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-11-29T07:45:22.568Z 运行后未发现可替代的更新条目。"
+      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-11-30T08:46:31.074Z 运行后未发现可替代的更新条目。"
     },
     {
       "date": "2026",
@@ -202,30 +178,10 @@
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-30-Tahun-2025-Penerapan-Tata-Kelola-dan-Manajemen-Risiko-Bagi-Penyelenggara-Inovasi-Teknologi-Sektor-Keuangan.aspx",
       "sourceAltLabel": "备用：OJK 站内检索",
       "sourceAltUrl": "https://www.ojk.go.id/id/regulasi/_layouts/15/osssearchresults.aspx?u=https%3A%2F%2Fwww.ojk.go.id%2Fid%2Fregulasi&k=Penerapan%20Tata%20Kelola%20Manajemen%20Risiko%20Penyelenggara%20Inovasi%20Teknologi%20Sektor%20Keuangan",
-      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-11-29T07:45:22.568Z 运行后未发现可替代的更新条目。"
+      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-11-30T08:46:31.074Z 运行后未发现可替代的更新条目。"
     }
   ],
   "licenses": {
-    "commercial-bank": [
-      {
-        "name": "PADK 14/2026：Tata Kelola dan Manajemen Risiko dalam Penyelenggaraan P...",
-        "sourceDate": "2026-10-28",
-        "effectiveDate": "2026-11-09",
-        "enactedDate": "2026-10-28",
-        "promulgatedDate": null,
-        "note": "OJK 发布了 PADK 14/2026，规则主题是Tata Kelola dan Manajemen Risiko dalam Penyelenggaraan Produk Investasi Perbankan Syariah。 这项规则把 ITSK 经营者的治理、风险管理、内控和系统责任放到更明确的监管框架里，ICS/PAJK 等主体都需要纳入准入后合规清单。",
-        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-14-Tahun-2026-Tata-Kelola-dan-Manajemen-Risiko-dalam-Penyelenggaraan-Produk-Investasi-Perbankan-Syariah.aspx"
-      },
-      {
-        "name": "SEOJK 20/SEOJK.08/2025：投诉处理公开与投诉服务报告",
-        "sourceDate": "2025-09-08",
-        "effectiveDate": "2027-01-01",
-        "enactedDate": "2025-09-08",
-        "promulgatedDate": null,
-        "note": "OJK 发布了 SEOJK 20/SEOJK.08/2025，规则主题是投诉处理公开与投诉服务报告。 这项规则强化投诉披露和服务报告，对面向消费者的银行、融资、P2P、聚合和数据类服务都有合规留痕要求。",
-        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-20-SEOJK08-2025-Publikasi-Penanganan-Pengaduan-dan-Laporan-Layanan-Pengaduan.aspx"
-      }
-    ],
     "bpr": [
       {
         "name": "BPR 最低资本与核心资本要求更新",
@@ -315,6 +271,17 @@
         "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-20-SEOJK08-2025-Publikasi-Penanganan-Pengaduan-dan-Laporan-Layanan-Pengaduan.aspx"
       }
     ],
+    "commercial-bank": [
+      {
+        "name": "SEOJK 20/SEOJK.08/2025：投诉处理公开与投诉服务报告",
+        "sourceDate": "2025-09-08",
+        "effectiveDate": "2027-01-01",
+        "enactedDate": "2025-09-08",
+        "promulgatedDate": null,
+        "note": "OJK 发布了 SEOJK 20/SEOJK.08/2025，规则主题是投诉处理公开与投诉服务报告。 这项规则强化投诉披露和服务报告，对面向消费者的银行、融资、P2P、聚合和数据类服务都有合规留痕要求。",
+        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-20-SEOJK08-2025-Publikasi-Penanganan-Pengaduan-dan-Laporan-Layanan-Pengaduan.aspx"
+      }
+    ],
     "p2p": [
       {
         "name": "SEOJK 20/SEOJK.08/2025：投诉处理公开与投诉服务报告",
@@ -329,9 +296,9 @@
   },
   "diagnostics": {
     "candidates": 8,
-    "validatedBriefings": 4,
-    "discardedUnverified": 4,
-    "generatedBriefings": 4,
+    "validatedBriefings": 3,
+    "discardedUnverified": 5,
+    "generatedBriefings": 3,
     "fallbackBriefings": 2
   }
 }
