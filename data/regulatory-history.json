@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T08:46:31.074Z",
-  "generatedDate": "2026-11-30",
+  "generatedAt": "2026-12-01T16:19:29.975Z",
+  "generatedDate": "2026-12-01",
   "mode": "accumulated-history",
   "reason": "github-actions",
   "siteHistoryStartDate": "2026-07-17",
-  "latestSnapshotGeneratedAt": "2026-11-30T08:46:31.074Z",
+  "latestSnapshotGeneratedAt": "2026-12-01T16:19:29.975Z",
   "sourcesChecked": [
     {
       "id": "ojk-regulasi",
@@ -48,6 +48,33 @@
     }
   ],
   "briefings": [
+    {
+      "date": "2026",
+      "sourceDate": "2026-11-16",
+      "effectiveDate": "2026-11-16",
+      "enactedDate": "2026-11-16",
+      "promulgatedDate": null,
+      "title": "PADK 16/2026：Manajemen Risiko Bagi Penyelenggara Inovasi Teknologi Se...",
+      "regulator": "OJK",
+      "licenses": [
+        "ICS / PKA"
+      ],
+      "licenseIds": [
+        "ics"
+      ],
+      "level": "高",
+      "summary": "OJK 发布了 PADK 16/2026，规则主题是Manajemen Risiko Bagi Penyelenggara Inovasi Teknologi Sektor Keuangan。",
+      "impact": "ICS/PKA 的治理、数据来源、模型解释、信息系统和持续监管要求可能变化。",
+      "action": "申牌或收购材料中补齐董事会职责、风险管理制度、信息安全职责、外包管理和持续合规机制。",
+      "keywords": "padk, manajemen risiko, ICS / PKA",
+      "sourceLabel": "OJK Regulasi",
+      "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-16-Tahun-2026-Penerapan-Manajemen-Risiko-Bagi-Penyelenggara-Inovasi-Teknologi-Sektor-Keuangan.aspx",
+      "sourceOriginalTitle": "Penerapan Manajemen Risiko Bagi Penyelenggara Inovasi Teknologi Sektor Keuangan",
+      "sourceStatus": "每日更新器于 2026-12-01T16:19:29.975Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "seenCount": 1
+    },
     {
       "date": "2026",
       "sourceDate": "2026-10-28",
@@ -240,10 +267,10 @@
       "sourceLabel": "OJK 官方法规页",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-7-Tahun-2026-Kewajiban-Penyediaan-Modal-Minimum-dan-Pemenuhan-Modal-Inti-Minimum-Bank-Perekonomian-Rakyat.aspx",
       "sourceOriginalTitle": "Kewajiban Penyediaan Modal Minimum dan Pemenuhan Modal Inti Minimum Bank Perekonomian Rakyat",
-      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-11-30T08:46:31.074Z 运行后未发现可替代的更新条目。",
+      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-01T16:19:29.975Z 运行后未发现可替代的更新条目。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-11-30",
-      "seenCount": 136,
+      "lastSeenDate": "2026-12-01",
+      "seenCount": 137,
       "sourceDate": "2026-06-12",
       "effectiveDate": "2026-06-30",
       "enactedDate": "2026-06-04",
@@ -269,10 +296,10 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-45-PADK06-2025-Laporan-Bulanan-Perusahaan-Pembiayaan-dan-Perusahaan-Pembiayaan-Syariah.aspx",
       "sourceOriginalTitle": "Laporan Bulanan Perusahaan Pembiayaan dan Perusahaan Pembiayaan Syariah",
-      "sourceStatus": "每日更新器于 2026-11-30T08:46:31.074Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
+      "sourceStatus": "每日更新器于 2026-12-01T16:19:29.975Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-11-30",
-      "seenCount": 136,
+      "lastSeenDate": "2026-12-01",
+      "seenCount": 137,
       "sourceDate": "2025-12-23",
       "effectiveDate": "2027-07-01",
       "enactedDate": "2025-12-23",
@@ -298,10 +325,10 @@
       "sourceLabel": "OJK 官方法规页",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-30-Tahun-2025-Penerapan-Tata-Kelola-dan-Manajemen-Risiko-Bagi-Penyelenggara-Inovasi-Teknologi-Sektor-Keuangan.aspx",
       "sourceOriginalTitle": "Penerapan Tata Kelola dan Manajemen Risiko Bagi Penyelenggara Inovasi Teknologi Sektor Keuangan",
-      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-11-30T08:46:31.074Z 运行后未发现可替代的更新条目。",
+      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-01T16:19:29.975Z 运行后未发现可替代的更新条目。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-11-30",
-      "seenCount": 136,
+      "lastSeenDate": "2026-12-01",
+      "seenCount": 137,
       "sourceDate": "2025-12-02",
       "effectiveDate": "2026-07-01",
       "enactedDate": "2025-11-21",
@@ -327,10 +354,10 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-23-SEOJK06-2025-Laporan-Bulanan-Perusahaan-Modal-Ventura-dan-Perusahaan-Modal-Ventura-Syariah.aspx",
       "sourceOriginalTitle": "Perubahan Atas Surat Edaran Otoritas Jasa Keuangan Nomor 25/SEOJK.05/2019 tentang Laporan Bulanan Perusahaan Modal Ventura dan Perusahaan Modal Ventura Syariah",
-      "sourceStatus": "每日更新器于 2026-11-30T08:46:31.074Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
+      "sourceStatus": "每日更新器于 2026-12-01T16:19:29.975Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-11-30",
-      "seenCount": 132,
+      "lastSeenDate": "2026-12-01",
+      "seenCount": 133,
       "sourceDate": "2025-10-22",
       "effectiveDate": "2027-04-01",
       "enactedDate": "2025-10-22",
@@ -364,10 +391,10 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-20-SEOJK08-2025-Publikasi-Penanganan-Pengaduan-dan-Laporan-Layanan-Pengaduan.aspx",
       "sourceOriginalTitle": "Publikasi Penanganan Pengaduan dan Laporan Layanan Pengaduan",
-      "sourceStatus": "每日更新器于 2026-11-30T08:46:31.074Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
+      "sourceStatus": "每日更新器于 2026-12-01T16:19:29.975Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-11-30",
-      "seenCount": 136,
+      "lastSeenDate": "2026-12-01",
+      "seenCount": 137,
       "sourceDate": "2025-09-08",
       "effectiveDate": "2027-01-01",
       "enactedDate": "2025-09-08",
@@ -375,6 +402,58 @@
     }
   ],
   "licenses": {
+    "ics": [
+      {
+        "name": "PADK 16/2026：Manajemen Risiko Bagi Penyelenggara Inovasi Teknologi Se...",
+        "sourceDate": "2026-11-16",
+        "effectiveDate": "2026-11-16",
+        "enactedDate": "2026-11-16",
+        "promulgatedDate": null,
+        "firstSeenDate": "2026-12-01",
+        "note": "OJK 发布了 PADK 16/2026，规则主题是Manajemen Risiko Bagi Penyelenggara Inovasi Teknologi Sektor Keuangan。 ICS/PKA 的治理、数据来源、模型解释、信息系统和持续监管要求可能变化。",
+        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-16-Tahun-2026-Penerapan-Manajemen-Risiko-Bagi-Penyelenggara-Inovasi-Teknologi-Sektor-Keuangan.aspx"
+      },
+      {
+        "name": "PADK 9/2026：Bentuk dan Susunan Laporan Penerapan Tata Kelola Yang Bai...",
+        "sourceDate": "2026-08-24",
+        "effectiveDate": "2026-08-24",
+        "enactedDate": "2026-08-24",
+        "promulgatedDate": null,
+        "firstSeenDate": "2026-09-15",
+        "note": "OJK 发布了 PADK 9/2026，规则主题是Bentuk dan Susunan Laporan Penerapan Tata Kelola Yang Baik bagi Penyelenggara Inovasi Teknologi Sektor Keuangan。 ICS/PKA 的治理、数据来源、模型解释、信息系统和持续监管要求可能变化。",
+        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-9-Tahun-2026-Bentuk-dan-Susunan-Laporan-Penerapan-Tata-Kelola-Yang-Baik-bagi-Penyelenggara-ITSK.aspx"
+      },
+      {
+        "name": "PADK 4/2026：反洗钱、反恐融资和防扩散融资实施指引",
+        "sourceDate": "2026-07-07",
+        "effectiveDate": "2026-07-07",
+        "enactedDate": "2026-07-07",
+        "promulgatedDate": null,
+        "firstSeenDate": "2026-07-20",
+        "note": "OJK 发布了 PADK 4/2026，规则主题是反洗钱、反恐融资和防扩散融资实施指引。 这项规则补强 AML/CFT/CPF 执行口径，涉及客户识别、交易监测、可疑活动处理和合规报告。",
+        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-4-Tahun-2026-Pedoman-Penerapan-Program-APUPPT-dan-Pencegahan-Pendanaan-Proliferasi-Senjata-Pemusnah-Massal-Bagi-Wali.aspx"
+      },
+      {
+        "name": "ITSK 经营者治理和风险管理规则落地",
+        "sourceDate": "2025-12-02",
+        "effectiveDate": "2026-07-01",
+        "enactedDate": "2025-11-21",
+        "promulgatedDate": "2025-12-02",
+        "firstSeenDate": "2026-07-17",
+        "note": "OJK 发布 POJK Nomor 30 Tahun 2025，主题为金融科技创新部门经营者的治理与风险管理。 ICS/PKA、PAJK/Loan Aggregator 等 ITSK 相关主体的准入后监管会更关注董事会责任、风险管理、内控、数据/系统治理和持续合规。",
+        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-30-Tahun-2025-Penerapan-Tata-Kelola-dan-Manajemen-Risiko-Bagi-Penyelenggara-Inovasi-Teknologi-Sektor-Keuangan.aspx"
+      },
+      {
+        "name": "SEOJK 20/SEOJK.08/2025：投诉处理公开与投诉服务报告",
+        "sourceDate": "2025-09-08",
+        "effectiveDate": "2027-01-01",
+        "enactedDate": "2025-09-08",
+        "promulgatedDate": null,
+        "firstSeenDate": "2026-07-17",
+        "note": "OJK 发布了 SEOJK 20/SEOJK.08/2025，规则主题是投诉处理公开与投诉服务报告。 这项规则强化投诉披露和服务报告，对面向消费者的银行、融资、P2P、聚合和数据类服务都有合规留痕要求。",
+        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-20-SEOJK08-2025-Publikasi-Penanganan-Pengaduan-dan-Laporan-Layanan-Pengaduan.aspx"
+      }
+    ],
     "commercial-bank": [
       {
         "name": "PADK 14/2026：Tata Kelola dan Manajemen Risiko dalam Penyelenggaraan P...",
@@ -457,48 +536,6 @@
         "firstSeenDate": "2026-07-17",
         "note": "OJK 发布 POJK Nomor 7 Tahun 2026，主题为 Bank Perekonomian Rakyat 的最低资本充足和最低核心资本满足要求。 BPR 收购或数字化改造不能只看历史实缴资本和壳价，还要重新核算资本充足、核心资本缺口和后续补资压力。",
         "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-7-Tahun-2026-Kewajiban-Penyediaan-Modal-Minimum-dan-Pemenuhan-Modal-Inti-Minimum-Bank-Perekonomian-Rakyat.aspx"
-      },
-      {
-        "name": "SEOJK 20/SEOJK.08/2025：投诉处理公开与投诉服务报告",
-        "sourceDate": "2025-09-08",
-        "effectiveDate": "2027-01-01",
-        "enactedDate": "2025-09-08",
-        "promulgatedDate": null,
-        "firstSeenDate": "2026-07-17",
-        "note": "OJK 发布了 SEOJK 20/SEOJK.08/2025，规则主题是投诉处理公开与投诉服务报告。 这项规则强化投诉披露和服务报告，对面向消费者的银行、融资、P2P、聚合和数据类服务都有合规留痕要求。",
-        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-20-SEOJK08-2025-Publikasi-Penanganan-Pengaduan-dan-Laporan-Layanan-Pengaduan.aspx"
-      }
-    ],
-    "ics": [
-      {
-        "name": "PADK 9/2026：Bentuk dan Susunan Laporan Penerapan Tata Kelola Yang Bai...",
-        "sourceDate": "2026-08-24",
-        "effectiveDate": "2026-08-24",
-        "enactedDate": "2026-08-24",
-        "promulgatedDate": null,
-        "firstSeenDate": "2026-09-15",
-        "note": "OJK 发布了 PADK 9/2026，规则主题是Bentuk dan Susunan Laporan Penerapan Tata Kelola Yang Baik bagi Penyelenggara Inovasi Teknologi Sektor Keuangan。 ICS/PKA 的治理、数据来源、模型解释、信息系统和持续监管要求可能变化。",
-        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-9-Tahun-2026-Bentuk-dan-Susunan-Laporan-Penerapan-Tata-Kelola-Yang-Baik-bagi-Penyelenggara-ITSK.aspx"
-      },
-      {
-        "name": "PADK 4/2026：反洗钱、反恐融资和防扩散融资实施指引",
-        "sourceDate": "2026-07-07",
-        "effectiveDate": "2026-07-07",
-        "enactedDate": "2026-07-07",
-        "promulgatedDate": null,
-        "firstSeenDate": "2026-07-20",
-        "note": "OJK 发布了 PADK 4/2026，规则主题是反洗钱、反恐融资和防扩散融资实施指引。 这项规则补强 AML/CFT/CPF 执行口径，涉及客户识别、交易监测、可疑活动处理和合规报告。",
-        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-4-Tahun-2026-Pedoman-Penerapan-Program-APUPPT-dan-Pencegahan-Pendanaan-Proliferasi-Senjata-Pemusnah-Massal-Bagi-Wali.aspx"
-      },
-      {
-        "name": "ITSK 经营者治理和风险管理规则落地",
-        "sourceDate": "2025-12-02",
-        "effectiveDate": "2026-07-01",
-        "enactedDate": "2025-11-21",
-        "promulgatedDate": "2025-12-02",
-        "firstSeenDate": "2026-07-17",
-        "note": "OJK 发布 POJK Nomor 30 Tahun 2025，主题为金融科技创新部门经营者的治理与风险管理。 ICS/PKA、PAJK/Loan Aggregator 等 ITSK 相关主体的准入后监管会更关注董事会责任、风险管理、内控、数据/系统治理和持续合规。",
-        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-30-Tahun-2025-Penerapan-Tata-Kelola-dan-Manajemen-Risiko-Bagi-Penyelenggara-Inovasi-Teknologi-Sektor-Keuangan.aspx"
       },
       {
         "name": "SEOJK 20/SEOJK.08/2025：投诉处理公开与投诉服务报告",
@@ -622,14 +659,14 @@
   },
   "diagnostics": {
     "candidates": 8,
-    "validatedBriefings": 3,
-    "discardedUnverified": 5,
-    "generatedBriefings": 3,
+    "validatedBriefings": 4,
+    "discardedUnverified": 4,
+    "generatedBriefings": 4,
     "fallbackBriefings": 2,
-    "currentBriefings": 5,
+    "currentBriefings": 6,
     "previousBriefings": 11,
-    "addedBriefings": 0,
-    "totalBriefings": 11,
+    "addedBriefings": 1,
+    "totalBriefings": 12,
     "historyLimit": 500
   }
 }
