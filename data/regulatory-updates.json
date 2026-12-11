@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T14:39:00.021Z",
-  "generatedDate": "2026-12-10",
+  "generatedAt": "2026-12-11T15:28:23.673Z",
+  "generatedDate": "2026-12-11",
   "mode": "daily-online-fetch",
   "reason": "github-actions",
   "sourcesChecked": [
@@ -39,10 +39,9 @@
       "name": "JDIH Bank Indonesia",
       "regulator": "BI",
       "url": "https://jdih.bi.go.id/",
-      "ok": true,
-      "status": 200,
-      "itemsFound": 50,
-      "matchedItems": 0
+      "ok": false,
+      "status": "FETCH_ERROR",
+      "error": "fetch failed"
     }
   ],
   "briefings": [
@@ -68,7 +67,7 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-45-PADK06-2025-Laporan-Bulanan-Perusahaan-Pembiayaan-dan-Perusahaan-Pembiayaan-Syariah.aspx",
       "sourceOriginalTitle": "Laporan Bulanan Perusahaan Pembiayaan dan Perusahaan Pembiayaan Syariah",
-      "sourceStatus": "每日更新器于 2026-12-10T14:39:00.021Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。"
+      "sourceStatus": "每日更新器于 2026-12-11T15:28:23.673Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。"
     },
     {
       "date": "2025",
@@ -102,7 +101,7 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-20-SEOJK08-2025-Publikasi-Penanganan-Pengaduan-dan-Laporan-Layanan-Pengaduan.aspx",
       "sourceOriginalTitle": "Publikasi Penanganan Pengaduan dan Laporan Layanan Pengaduan",
-      "sourceStatus": "每日更新器于 2026-12-10T14:39:00.021Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。"
+      "sourceStatus": "每日更新器于 2026-12-11T15:28:23.673Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。"
     },
     {
       "date": "2026",
@@ -127,7 +126,7 @@
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-7-Tahun-2026-Kewajiban-Penyediaan-Modal-Minimum-dan-Pemenuhan-Modal-Inti-Minimum-Bank-Perekonomian-Rakyat.aspx",
       "sourceAltLabel": "备用：OJK 站内检索",
       "sourceAltUrl": "https://www.ojk.go.id/id/regulasi/_layouts/15/osssearchresults.aspx?u=https%3A%2F%2Fwww.ojk.go.id%2Fid%2Fregulasi&k=Kewajiban%20Penyediaan%20Modal%20Minimum%20Bank%20Perekonomian%20Rakyat",
-      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-10T14:39:00.021Z 运行后未发现可替代的更新条目。"
+      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-11T15:28:23.673Z 运行后未发现可替代的更新条目。"
     },
     {
       "date": "2026",
@@ -154,7 +153,7 @@
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-30-Tahun-2025-Penerapan-Tata-Kelola-dan-Manajemen-Risiko-Bagi-Penyelenggara-Inovasi-Teknologi-Sektor-Keuangan.aspx",
       "sourceAltLabel": "备用：OJK 站内检索",
       "sourceAltUrl": "https://www.ojk.go.id/id/regulasi/_layouts/15/osssearchresults.aspx?u=https%3A%2F%2Fwww.ojk.go.id%2Fid%2Fregulasi&k=Penerapan%20Tata%20Kelola%20Manajemen%20Risiko%20Penyelenggara%20Inovasi%20Teknologi%20Sektor%20Keuangan",
-      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-10T14:39:00.021Z 运行后未发现可替代的更新条目。"
+      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-11T15:28:23.673Z 运行后未发现可替代的更新条目。"
     }
   ],
   "licenses": {
