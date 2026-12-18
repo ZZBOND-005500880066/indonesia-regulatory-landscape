@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T06:14:59.573Z",
-  "generatedDate": "2026-12-17",
+  "generatedAt": "2026-12-18T05:40:40.106Z",
+  "generatedDate": "2026-12-18",
   "mode": "accumulated-history",
   "reason": "github-actions",
   "siteHistoryStartDate": "2026-07-17",
-  "latestSnapshotGeneratedAt": "2026-12-17T06:14:59.573Z",
+  "latestSnapshotGeneratedAt": "2026-12-18T05:40:40.106Z",
   "sourcesChecked": [
     {
       "id": "ojk-regulasi",
@@ -41,13 +41,39 @@
       "name": "JDIH Bank Indonesia",
       "regulator": "BI",
       "url": "https://jdih.bi.go.id/",
-      "ok": true,
-      "status": 200,
-      "itemsFound": 50,
-      "matchedItems": 0
+      "ok": false,
+      "status": "FETCH_ERROR",
+      "error": "This operation was aborted"
     }
   ],
   "briefings": [
+    {
+      "date": "2026",
+      "sourceDate": "2026-12-03",
+      "effectiveDate": "2027-01-01",
+      "enactedDate": "2026-12-03",
+      "promulgatedDate": null,
+      "title": "PADK 19/2026：Pedoman Akuntansi Perbankan Syariah Indonesia Bagi Bank ...",
+      "regulator": "OJK",
+      "licenses": [
+        "商业银行"
+      ],
+      "licenseIds": [
+        "commercial-bank"
+      ],
+      "level": "中",
+      "summary": "OJK 发布了 PADK 19/2026，规则主题是Pedoman Akuntansi Perbankan Syariah Indonesia Bagi Bank Umum Syariah dan Unit Usaha Syariah。",
+      "impact": "商业银行准入、治理、资本、消费者保护或报送口径可能需要同步更新。",
+      "action": "把原文加入对应牌照法规索引，并在准入、收购、产品上线和持续合规清单中复核影响。",
+      "keywords": "padk, 商业银行",
+      "sourceLabel": "OJK Regulasi",
+      "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-19-Tahun-2026-Pedoman-Akuntansi-Perbankan-Syariah-Indonesia-Bagi-Bank-Umum-Syariah-dan-Unit-Usaha-Syariah.aspx",
+      "sourceOriginalTitle": "Pedoman Akuntansi Perbankan Syariah Indonesia Bagi Bank Umum Syariah dan Unit Usaha Syariah",
+      "sourceStatus": "每日更新器于 2026-12-18T05:40:40.106Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
+      "firstSeenDate": "2026-12-18",
+      "lastSeenDate": "2026-12-18",
+      "seenCount": 1
+    },
     {
       "date": "2026",
       "sourceDate": "2026-11-16",
@@ -267,10 +293,10 @@
       "sourceLabel": "OJK 官方法规页",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-7-Tahun-2026-Kewajiban-Penyediaan-Modal-Minimum-dan-Pemenuhan-Modal-Inti-Minimum-Bank-Perekonomian-Rakyat.aspx",
       "sourceOriginalTitle": "Kewajiban Penyediaan Modal Minimum dan Pemenuhan Modal Inti Minimum Bank Perekonomian Rakyat",
-      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-17T06:14:59.573Z 运行后未发现可替代的更新条目。",
+      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-18T05:40:40.106Z 运行后未发现可替代的更新条目。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-12-17",
-      "seenCount": 152,
+      "lastSeenDate": "2026-12-18",
+      "seenCount": 153,
       "sourceDate": "2026-06-12",
       "effectiveDate": "2026-06-30",
       "enactedDate": "2026-06-04",
@@ -296,10 +322,10 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-45-PADK06-2025-Laporan-Bulanan-Perusahaan-Pembiayaan-dan-Perusahaan-Pembiayaan-Syariah.aspx",
       "sourceOriginalTitle": "Laporan Bulanan Perusahaan Pembiayaan dan Perusahaan Pembiayaan Syariah",
-      "sourceStatus": "每日更新器于 2026-12-17T06:14:59.573Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
+      "sourceStatus": "每日更新器于 2026-12-18T05:40:40.106Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-12-17",
-      "seenCount": 152,
+      "lastSeenDate": "2026-12-18",
+      "seenCount": 153,
       "sourceDate": "2025-12-23",
       "effectiveDate": "2027-07-01",
       "enactedDate": "2025-12-23",
@@ -325,10 +351,10 @@
       "sourceLabel": "OJK 官方法规页",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-30-Tahun-2025-Penerapan-Tata-Kelola-dan-Manajemen-Risiko-Bagi-Penyelenggara-Inovasi-Teknologi-Sektor-Keuangan.aspx",
       "sourceOriginalTitle": "Penerapan Tata Kelola dan Manajemen Risiko Bagi Penyelenggara Inovasi Teknologi Sektor Keuangan",
-      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-17T06:14:59.573Z 运行后未发现可替代的更新条目。",
+      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-18T05:40:40.106Z 运行后未发现可替代的更新条目。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-12-17",
-      "seenCount": 152,
+      "lastSeenDate": "2026-12-18",
+      "seenCount": 153,
       "sourceDate": "2025-12-02",
       "effectiveDate": "2026-07-01",
       "enactedDate": "2025-11-21",
@@ -391,10 +417,10 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-20-SEOJK08-2025-Publikasi-Penanganan-Pengaduan-dan-Laporan-Layanan-Pengaduan.aspx",
       "sourceOriginalTitle": "Publikasi Penanganan Pengaduan dan Laporan Layanan Pengaduan",
-      "sourceStatus": "每日更新器于 2026-12-17T06:14:59.573Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
+      "sourceStatus": "每日更新器于 2026-12-18T05:40:40.106Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-12-17",
-      "seenCount": 152,
+      "lastSeenDate": "2026-12-18",
+      "seenCount": 153,
       "sourceDate": "2025-09-08",
       "effectiveDate": "2027-01-01",
       "enactedDate": "2025-09-08",
@@ -402,6 +428,68 @@
     }
   ],
   "licenses": {
+    "commercial-bank": [
+      {
+        "name": "PADK 19/2026：Pedoman Akuntansi Perbankan Syariah Indonesia Bagi Bank ...",
+        "sourceDate": "2026-12-03",
+        "effectiveDate": "2027-01-01",
+        "enactedDate": "2026-12-03",
+        "promulgatedDate": null,
+        "firstSeenDate": "2026-12-18",
+        "note": "OJK 发布了 PADK 19/2026，规则主题是Pedoman Akuntansi Perbankan Syariah Indonesia Bagi Bank Umum Syariah dan Unit Usaha Syariah。 商业银行准入、治理、资本、消费者保护或报送口径可能需要同步更新。",
+        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-19-Tahun-2026-Pedoman-Akuntansi-Perbankan-Syariah-Indonesia-Bagi-Bank-Umum-Syariah-dan-Unit-Usaha-Syariah.aspx"
+      },
+      {
+        "name": "PADK 14/2026：Tata Kelola dan Manajemen Risiko dalam Penyelenggaraan P...",
+        "sourceDate": "2026-10-28",
+        "effectiveDate": "2026-11-09",
+        "enactedDate": "2026-10-28",
+        "promulgatedDate": null,
+        "firstSeenDate": "2026-11-09",
+        "note": "OJK 发布了 PADK 14/2026，规则主题是Tata Kelola dan Manajemen Risiko dalam Penyelenggaraan Produk Investasi Perbankan Syariah。 这项规则把 ITSK 经营者的治理、风险管理、内控和系统责任放到更明确的监管框架里，ICS/PAJK 等主体都需要纳入准入后合规清单。",
+        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-14-Tahun-2026-Tata-Kelola-dan-Manajemen-Risiko-dalam-Penyelenggaraan-Produk-Investasi-Perbankan-Syariah.aspx"
+      },
+      {
+        "name": "POJK 17/2026：Rencana Bisnis Bank Umum",
+        "sourceDate": "2026-09-30",
+        "effectiveDate": "2026-09-30",
+        "enactedDate": "2026-09-21",
+        "promulgatedDate": "2026-09-30",
+        "firstSeenDate": "2026-10-16",
+        "note": "OJK 发布了 POJK 17/2026，规则主题是Rencana Bisnis Bank Umum。 商业银行准入、治理、资本、消费者保护或报送口径可能需要同步更新。",
+        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-17-Tahun-2026-Rencana-Bisnis-Bank-Umum.aspx"
+      },
+      {
+        "name": "PADK 10/2026：Manajemen Risiko Country Risk dan Transfer Risk Bagi Ban...",
+        "sourceDate": "2026-09-21",
+        "effectiveDate": "2026-09-21",
+        "enactedDate": "2026-09-21",
+        "promulgatedDate": null,
+        "firstSeenDate": "2026-10-01",
+        "note": "OJK 发布了 PADK 10/2026，规则主题是Manajemen Risiko Country Risk dan Transfer Risk Bagi Bank Umum。 商业银行准入、治理、资本、消费者保护或报送口径可能需要同步更新。",
+        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-10-Tahun-2026-Penerapan-Manajemen-Risiko-Country-Risk-dan-Transfer-Risk-Bagi-Bank-Umum.aspx"
+      },
+      {
+        "name": "PADK 4/2026：反洗钱、反恐融资和防扩散融资实施指引",
+        "sourceDate": "2026-07-07",
+        "effectiveDate": "2026-07-07",
+        "enactedDate": "2026-07-07",
+        "promulgatedDate": null,
+        "firstSeenDate": "2026-07-20",
+        "note": "OJK 发布了 PADK 4/2026，规则主题是反洗钱、反恐融资和防扩散融资实施指引。 这项规则补强 AML/CFT/CPF 执行口径，涉及客户识别、交易监测、可疑活动处理和合规报告。",
+        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-4-Tahun-2026-Pedoman-Penerapan-Program-APUPPT-dan-Pencegahan-Pendanaan-Proliferasi-Senjata-Pemusnah-Massal-Bagi-Wali.aspx"
+      },
+      {
+        "name": "SEOJK 20/SEOJK.08/2025：投诉处理公开与投诉服务报告",
+        "sourceDate": "2025-09-08",
+        "effectiveDate": "2027-01-01",
+        "enactedDate": "2025-09-08",
+        "promulgatedDate": null,
+        "firstSeenDate": "2026-07-17",
+        "note": "OJK 发布了 SEOJK 20/SEOJK.08/2025，规则主题是投诉处理公开与投诉服务报告。 这项规则强化投诉披露和服务报告，对面向消费者的银行、融资、P2P、聚合和数据类服务都有合规留痕要求。",
+        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-20-SEOJK08-2025-Publikasi-Penanganan-Pengaduan-dan-Laporan-Layanan-Pengaduan.aspx"
+      }
+    ],
     "ics": [
       {
         "name": "PADK 16/2026：Manajemen Risiko Bagi Penyelenggara Inovasi Teknologi Se...",
@@ -442,58 +530,6 @@
         "firstSeenDate": "2026-07-17",
         "note": "OJK 发布 POJK Nomor 30 Tahun 2025，主题为金融科技创新部门经营者的治理与风险管理。 ICS/PKA、PAJK/Loan Aggregator 等 ITSK 相关主体的准入后监管会更关注董事会责任、风险管理、内控、数据/系统治理和持续合规。",
         "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-30-Tahun-2025-Penerapan-Tata-Kelola-dan-Manajemen-Risiko-Bagi-Penyelenggara-Inovasi-Teknologi-Sektor-Keuangan.aspx"
-      },
-      {
-        "name": "SEOJK 20/SEOJK.08/2025：投诉处理公开与投诉服务报告",
-        "sourceDate": "2025-09-08",
-        "effectiveDate": "2027-01-01",
-        "enactedDate": "2025-09-08",
-        "promulgatedDate": null,
-        "firstSeenDate": "2026-07-17",
-        "note": "OJK 发布了 SEOJK 20/SEOJK.08/2025，规则主题是投诉处理公开与投诉服务报告。 这项规则强化投诉披露和服务报告，对面向消费者的银行、融资、P2P、聚合和数据类服务都有合规留痕要求。",
-        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-20-SEOJK08-2025-Publikasi-Penanganan-Pengaduan-dan-Laporan-Layanan-Pengaduan.aspx"
-      }
-    ],
-    "commercial-bank": [
-      {
-        "name": "PADK 14/2026：Tata Kelola dan Manajemen Risiko dalam Penyelenggaraan P...",
-        "sourceDate": "2026-10-28",
-        "effectiveDate": "2026-11-09",
-        "enactedDate": "2026-10-28",
-        "promulgatedDate": null,
-        "firstSeenDate": "2026-11-09",
-        "note": "OJK 发布了 PADK 14/2026，规则主题是Tata Kelola dan Manajemen Risiko dalam Penyelenggaraan Produk Investasi Perbankan Syariah。 这项规则把 ITSK 经营者的治理、风险管理、内控和系统责任放到更明确的监管框架里，ICS/PAJK 等主体都需要纳入准入后合规清单。",
-        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-14-Tahun-2026-Tata-Kelola-dan-Manajemen-Risiko-dalam-Penyelenggaraan-Produk-Investasi-Perbankan-Syariah.aspx"
-      },
-      {
-        "name": "POJK 17/2026：Rencana Bisnis Bank Umum",
-        "sourceDate": "2026-09-30",
-        "effectiveDate": "2026-09-30",
-        "enactedDate": "2026-09-21",
-        "promulgatedDate": "2026-09-30",
-        "firstSeenDate": "2026-10-16",
-        "note": "OJK 发布了 POJK 17/2026，规则主题是Rencana Bisnis Bank Umum。 商业银行准入、治理、资本、消费者保护或报送口径可能需要同步更新。",
-        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-17-Tahun-2026-Rencana-Bisnis-Bank-Umum.aspx"
-      },
-      {
-        "name": "PADK 10/2026：Manajemen Risiko Country Risk dan Transfer Risk Bagi Ban...",
-        "sourceDate": "2026-09-21",
-        "effectiveDate": "2026-09-21",
-        "enactedDate": "2026-09-21",
-        "promulgatedDate": null,
-        "firstSeenDate": "2026-10-01",
-        "note": "OJK 发布了 PADK 10/2026，规则主题是Manajemen Risiko Country Risk dan Transfer Risk Bagi Bank Umum。 商业银行准入、治理、资本、消费者保护或报送口径可能需要同步更新。",
-        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-10-Tahun-2026-Penerapan-Manajemen-Risiko-Country-Risk-dan-Transfer-Risk-Bagi-Bank-Umum.aspx"
-      },
-      {
-        "name": "PADK 4/2026：反洗钱、反恐融资和防扩散融资实施指引",
-        "sourceDate": "2026-07-07",
-        "effectiveDate": "2026-07-07",
-        "enactedDate": "2026-07-07",
-        "promulgatedDate": null,
-        "firstSeenDate": "2026-07-20",
-        "note": "OJK 发布了 PADK 4/2026，规则主题是反洗钱、反恐融资和防扩散融资实施指引。 这项规则补强 AML/CFT/CPF 执行口径，涉及客户识别、交易监测、可疑活动处理和合规报告。",
-        "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-4-Tahun-2026-Pedoman-Penerapan-Program-APUPPT-dan-Pencegahan-Pendanaan-Proliferasi-Senjata-Pemusnah-Massal-Bagi-Wali.aspx"
       },
       {
         "name": "SEOJK 20/SEOJK.08/2025：投诉处理公开与投诉服务报告",
@@ -659,14 +695,14 @@
   },
   "diagnostics": {
     "candidates": 7,
-    "validatedBriefings": 2,
-    "discardedUnverified": 5,
-    "generatedBriefings": 2,
+    "validatedBriefings": 3,
+    "discardedUnverified": 4,
+    "generatedBriefings": 3,
     "fallbackBriefings": 2,
-    "currentBriefings": 4,
+    "currentBriefings": 5,
     "previousBriefings": 12,
-    "addedBriefings": 0,
-    "totalBriefings": 12,
+    "addedBriefings": 1,
+    "totalBriefings": 13,
     "historyLimit": 500
   }
 }
