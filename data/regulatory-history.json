@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T06:55:14.430Z",
-  "generatedDate": "2026-12-30",
+  "generatedAt": "2026-12-31T06:57:37.498Z",
+  "generatedDate": "2026-12-31",
   "mode": "accumulated-history",
   "reason": "github-actions",
   "siteHistoryStartDate": "2026-07-17",
-  "latestSnapshotGeneratedAt": "2026-12-30T06:55:14.430Z",
+  "latestSnapshotGeneratedAt": "2026-12-31T06:57:37.498Z",
   "sourcesChecked": [
     {
       "id": "ojk-regulasi",
@@ -14,7 +14,7 @@
       "ok": true,
       "status": 200,
       "itemsFound": 205,
-      "matchedItems": 6
+      "matchedItems": 5
     },
     {
       "id": "bi-peraturan-default",
@@ -41,10 +41,9 @@
       "name": "JDIH Bank Indonesia",
       "regulator": "BI",
       "url": "https://jdih.bi.go.id/",
-      "ok": true,
-      "status": 200,
-      "itemsFound": 52,
-      "matchedItems": 0
+      "ok": false,
+      "status": "FETCH_ERROR",
+      "error": "This operation was aborted"
     }
   ],
   "briefings": [
@@ -68,10 +67,10 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-27-Tahun-2026-Perizinan-Perantara-Perdagangan-dalam-Bursa-Mineral-dan-Komoditas-Strategis.aspx",
       "sourceOriginalTitle": "Perizinan Perantara Perdagangan dalam Bursa Mineral dan Komoditas Strategis",
-      "sourceStatus": "每日更新器于 2026-12-30T06:55:14.430Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
+      "sourceStatus": "每日更新器于 2026-12-31T06:57:37.498Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
       "firstSeenDate": "2026-12-19",
-      "lastSeenDate": "2026-12-30",
-      "seenCount": 12
+      "lastSeenDate": "2026-12-31",
+      "seenCount": 13
     },
     {
       "date": "2026",
@@ -95,10 +94,10 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-27-Tahun-2026-Penyelenggaraan-Structured-Product-oleh-Bank-Umum.aspx",
       "sourceOriginalTitle": "Penyelenggaraan Structured Product oleh Bank Umum",
-      "sourceStatus": "每日更新器于 2026-12-30T06:55:14.430Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
+      "sourceStatus": "每日更新器于 2026-12-31T06:57:37.498Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
       "firstSeenDate": "2026-12-29",
-      "lastSeenDate": "2026-12-30",
-      "seenCount": 2
+      "lastSeenDate": "2026-12-31",
+      "seenCount": 3
     },
     {
       "date": "2026",
@@ -346,10 +345,10 @@
       "sourceLabel": "OJK 官方法规页",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-7-Tahun-2026-Kewajiban-Penyediaan-Modal-Minimum-dan-Pemenuhan-Modal-Inti-Minimum-Bank-Perekonomian-Rakyat.aspx",
       "sourceOriginalTitle": "Kewajiban Penyediaan Modal Minimum dan Pemenuhan Modal Inti Minimum Bank Perekonomian Rakyat",
-      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-30T06:55:14.430Z 运行后未发现可替代的更新条目。",
+      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-31T06:57:37.498Z 运行后未发现可替代的更新条目。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-12-30",
-      "seenCount": 165,
+      "lastSeenDate": "2026-12-31",
+      "seenCount": 166,
       "sourceDate": "2026-06-12",
       "effectiveDate": "2026-06-30",
       "enactedDate": "2026-06-04",
@@ -375,10 +374,10 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/PADK-45-PADK06-2025-Laporan-Bulanan-Perusahaan-Pembiayaan-dan-Perusahaan-Pembiayaan-Syariah.aspx",
       "sourceOriginalTitle": "Laporan Bulanan Perusahaan Pembiayaan dan Perusahaan Pembiayaan Syariah",
-      "sourceStatus": "每日更新器于 2026-12-30T06:55:14.430Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
+      "sourceStatus": "每日更新器于 2026-12-31T06:57:37.498Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-12-30",
-      "seenCount": 165,
+      "lastSeenDate": "2026-12-31",
+      "seenCount": 166,
       "sourceDate": "2025-12-23",
       "effectiveDate": "2027-07-01",
       "enactedDate": "2025-12-23",
@@ -404,10 +403,10 @@
       "sourceLabel": "OJK 官方法规页",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/POJK-Nomor-30-Tahun-2025-Penerapan-Tata-Kelola-dan-Manajemen-Risiko-Bagi-Penyelenggara-Inovasi-Teknologi-Sektor-Keuangan.aspx",
       "sourceOriginalTitle": "Penerapan Tata Kelola dan Manajemen Risiko Bagi Penyelenggara Inovasi Teknologi Sektor Keuangan",
-      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-30T06:55:14.430Z 运行后未发现可替代的更新条目。",
+      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-31T06:57:37.498Z 运行后未发现可替代的更新条目。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-12-30",
-      "seenCount": 165,
+      "lastSeenDate": "2026-12-31",
+      "seenCount": 166,
       "sourceDate": "2025-12-02",
       "effectiveDate": "2026-07-01",
       "enactedDate": "2025-11-21",
@@ -433,10 +432,10 @@
       "sourceLabel": "OJK Regulasi",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-23-SEOJK06-2025-Laporan-Bulanan-Perusahaan-Modal-Ventura-dan-Perusahaan-Modal-Ventura-Syariah.aspx",
       "sourceOriginalTitle": "Perubahan Atas Surat Edaran Otoritas Jasa Keuangan Nomor 25/SEOJK.05/2019 tentang Laporan Bulanan Perusahaan Modal Ventura dan Perusahaan Modal Ventura Syariah",
-      "sourceStatus": "每日更新器于 2026-12-30T06:55:14.430Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
+      "sourceStatus": "每日更新器于 2026-12-31T06:57:37.498Z 核验原文链接；HTTP 200，已按 OJK/BI 官网字段拆分制定日期、公布日期与生效日期。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-12-30",
-      "seenCount": 150,
+      "lastSeenDate": "2026-12-31",
+      "seenCount": 151,
       "sourceDate": "2025-10-22",
       "effectiveDate": "2027-04-01",
       "enactedDate": "2025-10-22",
@@ -470,10 +469,10 @@
       "sourceLabel": "OJK 官方法规页",
       "sourceUrl": "https://www.ojk.go.id/id/regulasi/Pages/SEOJK-20-SEOJK08-2025-Publikasi-Penanganan-Pengaduan-dan-Laporan-Layanan-Pengaduan.aspx",
       "sourceOriginalTitle": "Publikasi Penanganan Pengaduan dan Laporan Layanan Pengaduan",
-      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-30T06:55:14.430Z 运行后未发现可替代的更新条目。",
+      "sourceStatus": "人工核验基准快照保留；每日更新器于 2026-12-31T06:57:37.498Z 运行后未发现可替代的更新条目。",
       "firstSeenDate": "2026-07-17",
-      "lastSeenDate": "2026-12-30",
-      "seenCount": 165,
+      "lastSeenDate": "2026-12-31",
+      "seenCount": 166,
       "sourceDate": "2025-09-08",
       "effectiveDate": "2027-01-01",
       "enactedDate": "2025-09-08",
@@ -757,9 +756,9 @@
     ]
   },
   "diagnostics": {
-    "candidates": 6,
+    "candidates": 5,
     "validatedBriefings": 4,
-    "discardedUnverified": 2,
+    "discardedUnverified": 1,
     "generatedBriefings": 4,
     "fallbackBriefings": 3,
     "currentBriefings": 7,
